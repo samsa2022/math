@@ -1,0 +1,14 @@
+def menu():
+    print('---- Калькулятор ----')
+    print('1. Сложение')
+    print('2. Умножение')
+    print('3. Проверка на четность')
+    print('4. Выход')
+    choice = int(input('Выберите действие(1-4): '))
+    if choice == 1:
+        print('--- Сложение ---')
+        num1 = int(input('Введите число '))
+        num2 = int(input('Введите число '))
+        otvet = num1 + num2
+        print(otvet)
+
