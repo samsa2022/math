@@ -13,3 +13,22 @@ while True:
             otvet = num1 + num2
             print(otvet)
 
+        elif choice == 2:
+            print('--- Умножение ---')
+            num1 = int(input('Введите число '))
+            num2 = int(input('Введите число '))
+            otvet = num1 * num2
+            print(otvet)
+
+        elif choice == 3:
+            print('--- Проверка на четность ---')
+            num1 = int(input('Введите число '))
+            if num1 // 2:
+                otvet = num1 // 2
+                print(otvet)
+            else:
+                print('Ваше число нечетное!')
+
+
+
+
