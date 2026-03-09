@@ -11,4 +11,11 @@ def menu():
         num2 = int(input('Введите число '))
         otvet = num1 + num2
         print(otvet)
+    elif choice == 2:
+        print('--- Умножение ---')
+        num1 = int(input('Введите число '))
+        num2 = int(input('Введите число '))
+        otvet = num1 * num2
+        print(otvet)
+
 
